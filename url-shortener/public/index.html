@@ -1,0 +1,35 @@
+<!doctype html>
+<html>
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Mini URL Shortener</title>
+  <style>
+    body { font-family: Arial, sans-serif; max-width:900px; margin:20px auto; padding:0 12px; }
+    input { padding:8px; width:100%; box-sizing:border-box; }
+    button { padding:8px 12px; margin-top:8px; }
+    table { width:100%; border-collapse:collapse; margin-top:12px; }
+    th, td { text-align:left; padding:8px; border-bottom:1px solid #eee; }
+    .muted { color:#666; font-size:0.9em; }
+  </style>
+</head>
+<body>
+  <h1>Mini URL Shortener</h1>
+  <form id="createForm">
+    <div>
+      <input id="url" placeholder="Long URL (include https://)" required />
+    </div>
+    <div style="margin-top:8px">
+      <input id="title" placeholder="Title (optional)" />
+    </div>
+    <button type="submit">Create Short Link</button>
+  </form>
+
+  <div id="result" style="margin-top:12px"></div>
+
+  <h2 style="margin-top:20px">Links</h2>
+  <div id="linksArea">Loading...</div>
+
+  <script src="/app.js"></script>
+</body>
+</html>
